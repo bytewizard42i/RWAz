@@ -6,6 +6,8 @@
 
 > **Midnight technical rule:** In the DIDzMonolith checkout, follow the [DIDzM sources-of-truth policy](../DIDzMonolith-docs/midnight/MIDNIGHT_SOURCES_OF_TRUTH.md) for source routing and the [current Midnight schema](../DIDzMonolith-docs/midnight/MIDNIGHT_CURRENT_SCHEMA.md) for architecture, integration, and evidence labels.
 
+Stage: TestWired (localnet) — `rwa_registry` live via `@didz/adapter-midnight-localnet`. See [`ROADMAP.md`](ROADMAP.md) for phases and ZKIR baselines.
+
 **Real-world asset identity, ownership, encumbrance, and provenance for DIDzM, on Midnight.**
 
 > **On the name:** the term *RWAz* — real-world-asset tokenized asset registries — was coined by **Stephen Feik, Esq.** in a LinkedIn conversation with the project's founder. Credit travels with the term.

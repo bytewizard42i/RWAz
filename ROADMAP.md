@@ -88,3 +88,19 @@ registry and lifecycle status it reuses.
 
 - `SilentLedger`, `equineProData`, `petProData`, `LegacyKey`, `safeHealthData`
 - `4DeFi.pro` real-estate title contract market (ideation, depends on Phase 2 + Phase 5): see `docs/REAL_ESTATE_TITLE_CONTRACT_MARKET.md`
+
+## ZKIR baseline summary (captured Dec 19, 2026)
+
+Measured with `node ../scripts/zkir-baseline.mjs build` (17 circuits, 17 unique digests, ZKIR `2.0`):
+
+- **`build/accredited-transfer/zkir/` (6 circuits):** 52–263 instructions.
+  - Notable: `assert_recipient_accredited.zkir` (263 instr, 1 `persistent_hash`, **32 `transient_hash`**, 4 `constrain_bits`) — highest `transient_hash` count across core pillars.
+  - `onboard.zkir` (159 instr, 2 `persistent_hash`, 2 `transient_hash`, 2 `ec_mul`).
+- **`build/rwa-credentials/zkir/` (5 circuits):** 14–213 instructions.
+  - Largest: `issue_credential.zkir` (213 instr, 2 `persistent_hash`, 8 `constrain_bits`).
+- **`build/rwa-registry/zkir/` (6 circuits):** 90–237 instructions.
+  - Largest: `transfer_ownership.zkir` (237 instr, 2 `persistent_hash`, 7 `constrain_bits`).
+
+## Cross-pollination notes (Dec 19, 2026)
+
+- RiskAtlas strategy docs are present in `RWAz/docs/` — ensure the `RWAz` gitlink is updated in the root `DIDzMonolith` repo so fresh clones see them (Clara Finding #5).
