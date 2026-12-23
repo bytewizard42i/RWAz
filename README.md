@@ -36,6 +36,29 @@ asset's permanent identity with its changeable ownership.
 
 ---
 
+## Asset rights in the Constellation Protocol
+
+The proposed [DIDz holder experience](https://github.com/bytewizard42i/didz-dapp-system#the-constellation-protocol)
+connects credentials, assets and permissions privately. A maintenance provider
+might ask whether the person approving work order 48319 has a current
+qualification and authority over the property. The provider has no reason
+to see every property that person owns.
+
+| Question | Where the answer belongs |
+| --- | --- |
+| Which property is involved, and who holds the relevant rights now? | RWAz checks the asset record and applicable restrictions. |
+| Does this same person hold the qualification? | DIDz presents the agreed evidence from a trusted issuer. Combining two people's proofs must fail. |
+| May an agent request a quote? | [AgenticDID](https://github.com/bytewizard42i/AgenticDID_io_me) checks a separate, limited grant. |
+
+**Transfer test.** After a sale, recheck the current rights. The buyer
+does not inherit the seller's professional credential or agent permissions.
+An old receipt cannot establish current ownership. Signing in through the
+proposed Midnight Passport connection would not transfer title.
+
+The [roadmap](ROADMAP.md) records local registry tests. The combined work
+order is a proposed scenario. See the [asset architecture](docs/ARCHITECTURE.md)
+and the separate [qualification check in a transfer simulation](tests/accredited_transfer.sim.test.mjs).
+
 ## The DIDzM Premise
 
 The world's digital verification system is on its head. You must submit large
