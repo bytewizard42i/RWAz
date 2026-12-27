@@ -59,6 +59,12 @@ The [roadmap](ROADMAP.md) records local registry tests. The combined work
 order is a proposed scenario. See the [asset architecture](docs/ARCHITECTURE.md)
 and the separate [qualification check in a transfer simulation](tests/accredited_transfer.sim.test.mjs).
 
+## Mapping a registry record
+
+**Proposed adapter rule** · Translate a registry's versioned fields into separate names for the asset, current holder and proposed recipient. When a partner changes the order of its references, update only its reviewed mapping. Keep the source registry and record version with the evidence.
+
+Use three different references in a test. Compare the mapped holder with the current title record before considering a transfer. Hold a mismatch or an unknown format for review. An imported owner field by itself cannot transfer title.
+
 ## The DIDzM Premise
 
 The world's digital verification system is on its head. You must submit large
